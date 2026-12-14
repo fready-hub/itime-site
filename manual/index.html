@@ -22,7 +22,7 @@
 
   <main class="doc">
     <h1>아이타임 사용 설명서</h1>
-    <div class="date">앱 버전 1.4.2 기준 · 2026년 11월</div>
+    <div class="date">앱 버전 1.4.11 기준 · 2026년 12월</div>
 
     <p>아이타임은 여러 자녀의 학원 시간표·보강·학원비 결제일을 한 폰에서 관리하는 앱이에요.
       처음이라면 <a href="#start">시작하기</a>의 세 단계만 따라 하면 시간표가 채워져요.</p>
@@ -142,7 +142,9 @@
       <li><span class="kbd">‹</span> <span class="kbd">›</span>로 주를 옮기고, <strong>이번 주</strong>로 이번 주로 돌아와요.</li>
       <li>시간 눈금은 24시간(14:00) 또는 오전/오후(오후 2)로 볼 수 있어요. <a href="#settings">설정</a>의 <strong>시간 표기</strong>에서 바꿔요.</li>
       <li>처음엔 오후 2시부터 보여요. 위아래로 밀면 아침 7시~밤 11시까지 볼 수 있어요.</li>
-      <li>두 아이 수업이 같은 시간에 있으면 칸을 나눠 나란히 보여줘요.</li>
+      <li>같은 시간에 수업이 여러 개 겹치면 칸을 나눠 나란히 보여줘요. 겹친 수가 많은 요일은 그 요일 칸이 더 넓어져요. 칸이 좁으면 아이 이름 대신 <strong>첫 글자 동그라미</strong>로 보여주고, 학원 이름은 칸에 맞춰 줄이거나 줄을 나눠요.</li>
+      <li>이번 주를 볼 때 지금 시각에 <strong>빨간 선</strong>이 보여요(가로·세로 모두).</li>
+      <li id="week-layout"><a href="#settings">설정</a>의 <strong>주간 시간표</strong>에서 <strong>세로</strong>와 <strong>가로</strong> 중에 골라요(처음엔 세로). <strong>가로</strong>는 요일마다 한 줄씩 가로로 시간이 흐르고, 그 줄 안에 <strong>아이별 한 줄</strong>이 있어요. 수업·보강 칸 안에도 아이 동그라미가 같이 보여서 어느 아이 수업인지 바로 알 수 있어요. 그 주에 일정이 있는 시간만 보이고, 좁으면 옆으로 밀어서 봐요. 위에서 <strong>아이 한 명</strong>을 고르면 설정과 상관없이 늘 세로예요. 이 설정은 이 폰에만 적용돼요.</li>
       <li id="school">학교를 등록한 아이는 <strong>학교</strong> 블록(학교 아이콘, 회색 테두리)이 등교~하교 시간에 보여요. 처음 화면은 하교 즈음부터 보여서 "하교 → 학원" 순서가 한눈에 보여요.
         누르면 그 날 교시별 과목이 나와요. 공휴일·재량휴업일·방학처럼 학교가 쉬는 날(나이스 학사일정)엔 블록이 없어요.
         같은 아이의 학원 수업과 시간이 겹치면 블록에 <strong>⚠</strong> 표시가 붙어요.</li>
@@ -206,6 +208,10 @@
     <p>학원비를 냈으면 <strong>결제 완료</strong>를 눌러요. <strong>낸 금액</strong>을 묻는 창이 뜨는데, 수강에 학원비 금액을 넣어 뒀으면 그 금액이 먼저 채워져 있어요. 다르면 고치고, 몰라도 비운 채로 <strong>결제 완료</strong>를 누르면 돼요.
       결제 기록이 남고 다음 결제일이 주기만큼 넘어가며, 알림도 새 결제일로 다시 맞춰져요.
       위쪽 노란 줄은 <strong>오늘이거나 지난</strong> 학원비가 몇 건인지 알려줘요.</p>
+    <h3 id="payinfo">입금 계좌와 청구 링크</h3>
+    <p><strong>학원</strong> 탭에서 학원을 만들거나 고칠 때 <strong>입금 계좌</strong>(예: 은행과 계좌번호 한 줄)와 <strong>청구 링크</strong>(학원이 보낸 청구서·결제 페이지 주소, <code>https://</code>로 시작)를 넣을 수 있어요. 둘 다 선택이에요.
+      넣어 두면 결제일이 오늘이거나 지난 학원비 줄에 <strong>계좌 복사</strong> · <strong>청구서 열기</strong> · <strong>전화</strong> 버튼이 나와요(값이 있는 것만). <strong>계좌 복사</strong>는 계좌를 복사해 두니 은행 앱에 붙여 넣으면 되고, <strong>청구서 열기</strong>는 주소를 확인하는 창에서 <strong>열기</strong>를 누르면 브라우저로 열어요.
+      앱이 결제나 송금을 대신하지는 않아요. 가족 공간에서 <strong>보기만</strong>으로 참여한 폰도 이 버튼은 쓸 수 있어요.</p>
     <h3 id="total">한 달 학원비 합계</h3>
     <p><strong>학원</strong> 탭 맨 위에서 이번 달에 다니는 학원의 학원비를 <strong>아이별</strong>과 <strong>전체</strong>로 더해 보여줘요.
       3개월·6개월에 한 번 내는 학원비는 <strong>한 달 몫</strong>(3개월 30만원이면 10만원)으로 나눠 더해요. 금액을 넣지 않은 수강은 "금액 없는 수강 N곳"으로 따로 알려줘요.</p>
@@ -242,6 +248,13 @@
       <li>"가족 공간에 참여할까요?"에서 <strong>참여하기</strong>.</li>
     </ol>
     <div class="warn">참여하면 이 폰의 기록이 <strong>가족 공간의 기록으로 바뀌어요</strong>. 지금 기록이 필요하면 먼저 <a href="#backup">백업을 내보내</a> 두세요.</div>
+    <h3>가족 목록과 받기 확인</h3>
+    <p>설정 → <strong>가족 공유</strong> 맨 위 카드에서 지금 가족 공간 상태를 봐요. 초대로 참여한 <strong>구성원</strong>도 주인처럼 <strong>나 · 이 기기</strong>, <strong>주인</strong>, 다른 구성원을 목록으로 볼 수 있어요(보기만 해요 — <strong>내보내기</strong>는 주인만 해요).</p>
+    <ul>
+      <li>카드 아래에 <strong>마지막 확인 12월 14일 09:30 · 새 변경 없음</strong>처럼 가족 공간을 마지막으로 확인한 때와 결과가 한 줄로 나와요. 결과는 <strong>변경을 받았어요</strong> · <strong>새 변경 없음</strong> · <strong>올렸어요</strong> · <strong>오프라인이라 받지 못했어요</strong> 같은 말로 나와요.</li>
+      <li>가족이 고친 게 안 보이면 <strong>지금 받기</strong>(서버에서 바로 읽어 이 폰에 반영해요)를 눌러 보세요. 받았으면 <strong>가족 공간의 변경을 받았어요</strong>, 받을 게 없으면 <strong>새로 받을 변경이 없어요</strong>라고 알려줘요. 받지 못하면 <strong>변경을 받지 못했어요. 잠시 뒤 다시 눌러 보세요</strong>가 나오니 잠시 뒤 다시 눌러요.</li>
+      <li>수업·결제 기록을 눌렀을 때 뜨는 창에 <strong>등록: 내 폰</strong> 또는 <strong>등록: 가족 폰</strong> 줄이 있으면 그 항목을 만든 폰을 알려줘요. 이 줄은 가족 공유를 쓰면서 새로 만든 항목부터 나오고, 그 전에 만든 항목에는 없어요.</li>
+    </ul>
     <h3>나가기·내보내기·삭제</h3>
     <ul>
       <li><strong>가족 공간에서 나가기</strong>(가족) — 이 폰의 기록을 남겨 내 가족 공간으로 새로 쓰거나, 모두 비울 수 있어요.</li>
@@ -272,6 +285,7 @@
     <p><strong>스케줄</strong> 탭 오른쪽 위 톱니바퀴로 들어가요.</p>
     <ul>
       <li><strong>가족 공유</strong> — <a href="#family">7장</a></li>
+      <li><strong>주간 시간표</strong>(화면) — <strong>세로</strong>와 <strong>가로</strong> 중에 골라요. 자세한 건 <a href="#week-layout">2장 주간</a>. 이 폰에만 적용돼요.</li>
       <li><strong>시간 표기</strong>(화면) — 시간을 <strong>24시간</strong>(15:00) 또는 <strong>오전/오후</strong>(오후 3:00) 중 어느 쪽으로 보여줄지 골라요. 주간 시간표의 눈금, 오늘·월간 목록, 수업 정보, 인쇄하는 PDF까지 모두 따라가요. 이 폰에만 적용되고 가족에게는 영향이 없어요(기본 24시간).</li>
       <li><strong>도움말</strong> — 시간 표기 아래에 있어요. <strong>사용 설명서</strong>(이 페이지) · <strong>자주 묻는 질문</strong>(<a href="#faq">10장</a>) · <strong>문의하기</strong>(<a href="../support.html">문의 페이지</a>)로 연결돼요.</li>
       <li><strong>백업 내보내기 · 가져오기</strong> — <a href="#backup">8장</a></li>
@@ -302,6 +316,8 @@
         이때도 <strong>아이타임을 가끔 열면</strong> 그때마다 알림을 다시 맞춰서 결제일이 가까울수록 더 정확해져요.</p></details>
     <details><summary>결제일 전에 미리 알려줄 수는 없나요?</summary>
       <p>지금은 결제일 당일 알림 한 번이에요. 학원 탭에서 7일 전부터 <span class="tag t-soon">D-7</span> 같은 표시로 미리 볼 수 있어요.</p></details>
+    <details><summary>가족이 고친 게 내 폰에 안 보여요.</summary>
+      <p>설정 → <strong>가족 공유</strong>에서 <strong>마지막 확인</strong> 줄을 보고 <strong>지금 받기</strong>를 눌러 보세요. <strong>오프라인이라 받지 못했어요</strong>면 인터넷 연결을 확인하고, <strong>변경을 받지 못했어요</strong>면 잠시 뒤 다시 눌러요. 그래도 안 되면 <a href="../support.html">문의 페이지</a>로 알려 주세요. 가족이 <strong>보기만</strong>으로 참여했다면 그 폰에서는 고칠 수 없어요.</p></details>
     <details><summary>같은 학원에 두 아이가 다녀요.</summary>
       <p>학원은 한 번만 등록하고, 아이마다 <strong>+ 학원 추가</strong>로 연결하세요. 시간과 학원비를 아이별로 따로 정할 수 있어요.</p></details>
     <details><summary>방학이라 학원을 잠깐 쉬어요.</summary>
